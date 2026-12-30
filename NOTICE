@@ -1,0 +1,15 @@
+Lantern 65 replay
+
+Based on the Lantern 65 workshop by Tony Loehr and the OpenAI Physical
+Engineering project under the Apache License, Version 2.0.
+Source: https://github.com/openai/community-plugins/tree/a90599f63c069bc34bc3898c8c6ac907962a6961/docs/media/physical-engineering/lantern-65
+
+This independent reproduction adds a parameterized frame study, a lighter
+guard experiment, replay scripts, measurement reconciliation and packaging.
+The standalone viewer adapts the workshop viewer with local download links
+and a self-contained fallback image. The archive preserves its original UI.
+
+KiCad symbol, footprint and model credits, the library exception, and
+licenses are in Flight-controller/licenses inside Lantern-65.zip.
+Aircraft/source contains the upstream design and runtime notices.
+No affiliation with or endorsement by OpenAI or the hardware vendors is implied.

@@ -1,0 +1,66 @@
+{
+  "01-nominal": {
+    "rotor_mm": 0.3,
+    "collisions": 5,
+    "overlap_mm3": 9.9367366,
+    "board_mm": 0.0,
+    "board_parts": 41,
+    "volume_mm3": 7135.96143,
+    "mass_g": 6.636,
+    "failed_checks": [
+      "FL-guard-top-coverage",
+      "FL-displaced-sweep",
+      "FR-guard-top-coverage",
+      "FR-displaced-sweep",
+      "RL-guard-top-coverage",
+      "RL-displaced-sweep",
+      "RR-guard-top-coverage",
+      "RR-displaced-sweep"
+    ]
+  },
+  "02-expanded": {
+    "rotor_mm": 0.9,
+    "collisions": 6,
+    "overlap_mm3": 15.1893983,
+    "board_mm": 0.0,
+    "board_parts": 41,
+    "volume_mm3": 8779.92244,
+    "mass_g": 8.165,
+    "failed_checks": []
+  },
+  "03-windows": {
+    "rotor_mm": 0.9,
+    "collisions": 0,
+    "overlap_mm3": 0,
+    "board_mm": 0.428897,
+    "board_parts": 41,
+    "volume_mm3": 8578.41269,
+    "mass_g": 7.978,
+    "failed_checks": []
+  },
+  "04-scallop": {
+    "rotor_mm": 0.9,
+    "collisions": 0,
+    "overlap_mm3": 0,
+    "board_mm": 0.694849,
+    "board_parts": 41,
+    "volume_mm3": 8575.73237,
+    "mass_g": 7.975,
+    "failed_checks": []
+  },
+  "05-light-study": {
+    "rotor_mm": 0.9,
+    "collisions": 0,
+    "overlap_mm3": 0,
+    "board_mm": 0.694849,
+    "board_parts": 41,
+    "volume_mm3": 7575.29734,
+    "mass_g": 7.045,
+    "failed_checks": [
+      "FL-guard-walls",
+      "FR-guard-walls",
+      "RL-guard-walls",
+      "RR-guard-walls"
+    ]
+  }
+}
